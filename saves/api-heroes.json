@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Артур",
+    "heroClass": "warrior",
+    "level": 1,
+    "experience": 0,
+    "gold": 50,
+    "weapon": {
+      "code": "training-sword",
+      "enchantments": []
+    },
+    "armor": {
+      "code": "chainmail",
+      "enchantments": []
+    },
+    "inventory": [],
+    "achievements": []
+  },
+  {
+    "name": "мапер",
+    "heroClass": "ranger",
+    "level": 40,
+    "experience": 1940,
+    "gold": 68486,
+    "weapon": {
+      "code": "dawn-blade",
+      "enchantments": [
+        "fiery"
+      ]
+    },
+    "armor": {
+      "code": "dragonscale-armor",
+      "enchantments": []
+    },
+    "inventory": [
+      {
+        "code": "dragonscale-armor",
+        "enchantments": [
+          "warding"
+        ]
+      },
+      {
+        "code": "dawn-blade",
+        "enchantments": [
+          "fiery"
+        ]
+      }
+    ],
+    "achievements": [
+      "first-blood",
+      "lucky",
+      "veteran",
+      "dragon-slayer"
+    ]
+  },
+  {
+    "name": "Merlin",
+    "heroClass": "mage",
+    "level": 14,
+    "experience": 960,
+    "gold": 9736,
+    "weapon": {
+      "code": "dawn-blade",
+      "enchantments": [
+        "sharp"
+      ]
+    },
+    "armor": {
+      "code": "crypt-mail",
+      "enchantments": [
+        "sturdy"
+      ]
+    },
+    "inventory": [],
+    "achievements": [
+      "first-blood",
+      "lucky",
+      "veteran",
+      "dragon-slayer"
+    ]
+  }
+]
